@@ -1,6 +1,6 @@
 CC = gcc
 CFLAGS = -Wall
-objects = Day02.o 
+objects = Day02.o LinkedList.o
 
 all: Day02
 
